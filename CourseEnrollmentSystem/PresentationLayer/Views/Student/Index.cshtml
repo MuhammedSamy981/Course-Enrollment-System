@@ -1,0 +1,53 @@
+﻿@addTagHelper *,PresentationLayer
+
+@{
+  ViewData["Title"] = "Student Management";
+}
+@model List<StudentViewModel>
+
+    <table class="text-center container table table-striped">
+        <caption class="caption-top">
+            <a class="btn btn-primary" href="/student/create">Add new student</a>
+        </caption>
+        <thead>
+            <th>#</th>
+    <th>FullName</th>
+    <th>Email</th>
+        <th>Birthdate</th>
+        </thead>
+        <tbody>
+
+            @{
+                int count = 0;
+                foreach (var student in Model)
+                {
+                    count++;
+                    <tr>
+                        <th scope="row">@count</th>
+                        <td>@student.FullName</td>
+                        <td>@student.Email</td>
+                        <td>@student.Birthdate</td>
+
+                        <td>
+                        <button type="button" class="btn btn-info me-md-4 mb-1" data-bs-toggle="modal" data-bs-target="#detailsModal_@student.Id">Details</button>
+                            <a class="btn btn-success me-md-4 mb-1" href="/student/edit/@student.Id">Edit</a>
+                            <a class="btn btn-danger mb-1" href="/student/delete/@student.Id"
+                                onclick="return confirm('Are you sure you want to delete this student ?')">Delete</a>
+                        </td>
+                    </tr>
+
+<div class="modal fade" id="detailsModal_@student.Id" tabindex="-1" aria-hidden="true">
+                     <partial name="_Details" model="student"/>
+</div>
+                }
+            }
+        </tbody>
+    </table>
+
+     @if (ViewBag.studentsCount != 0 || ViewBag.studentsPageSize != 0)
+{
+   <vc:pagination page-size="@ViewBag.studentsPageSize" list-length="@ViewBag.studentsCount" action-name="index"
+        controller-name="student">
+    </vc:pagination>
+   
+}

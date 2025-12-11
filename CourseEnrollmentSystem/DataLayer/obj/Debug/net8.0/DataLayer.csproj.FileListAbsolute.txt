@@ -1,0 +1,12 @@
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\bin\Debug\net8.0\DataLayer.deps.json
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\bin\Debug\net8.0\DataLayer.dll
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\bin\Debug\net8.0\DataLayer.pdb
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.csproj.AssemblyReference.cache
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.AssemblyInfoInputs.cache
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.AssemblyInfo.cs
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.csproj.CoreCompileInputs.cache
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.dll
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\refint\DataLayer.dll
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.pdb
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\ref\DataLayer.dll

@@ -1,0 +1,42 @@
+﻿@{
+  ViewData["Title"] = "Create Student";
+}
+
+@model CreateStudentViewModel
+<form  class="container" id="studentForm" method="post">
+
+  <div class="col-12 text-center container p-3">
+    <legend class="text-secondary text-uppercase">Student Form</legend>
+  </div>
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control" asp-for="FullName" placeholder="FullName">
+    <span class="form-text text-danger" asp-validation-for="FullName"></span>
+  </div>
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control " asp-for="Email" placeholder="Email">
+    <span class="form-text text-danger" asp-validation-for="Email"></span>
+  </div>
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control " asp-for="PhoneNumber" placeholder="PhoneNumber">
+    <span class="form-text text-danger" asp-validation-for="PhoneNumber"></span>
+  </div>
+
+    <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control " asp-for="Birthdate" placeholder="Birthdate">
+    <span class="form-text text-danger" asp-validation-for="Birthdate"></span>
+  </div>
+
+    <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control " asp-for="NationalIdNo" placeholder="NationalIdNo">
+    <span class="form-text text-danger" asp-validation-for="NationalIdNo"></span>
+  </div>
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <button class="col-lg-3 text-uppercase btn btn-secondary" type="submit">
+      Add
+    </button>
+  </div>
+</form>

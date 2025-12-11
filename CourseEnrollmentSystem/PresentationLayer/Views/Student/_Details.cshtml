@@ -1,0 +1,21 @@
+﻿@{
+  ViewData["Title"] = "Student Details";
+}
+
+@model StudentViewModel
+    <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" >Student details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+              <h2 class="fs-5">@Model.FullName</h2>
+      <p >Birthdate: @Model.Birthdate</p>
+            <p >NationalIdNo: @Model.NationalIdNo</p>
+                  <p >Email: @Model.Email</p>
+                        <p >PhoneNumber: @Model.PhoneNumber</p>
+      </div>
+    </div>
+  </div>
+

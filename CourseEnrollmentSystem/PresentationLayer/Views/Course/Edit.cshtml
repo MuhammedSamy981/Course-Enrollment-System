@@ -1,0 +1,36 @@
+﻿@{
+  ViewData["Title"] = "Edit Course";
+}
+
+@model EditCourseViewModel
+<form id="courseForm" name="CourseForm" class="container"
+  method="post">
+
+  <div class="col-12 text-center container p-3">
+    <legend class="text-secondary text-uppercase">Course Form</legend>
+  </div>
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control " asp-for="Title" placeholder="Title">
+    <span class="form-text text-danger" asp-validation-for="Title"></span>
+  </div>
+
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <input class="form-control " asp-for="MaximumCapacity" placeholder="MaximumCapacity">
+    <span class="form-text text-danger" asp-validation-for="MaximumCapacity"></span>
+  </div>
+
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+    <textarea class="form-control" asp-for="Description" placeholder="Description">
+    </textarea>
+  </div>
+
+  <div class="container col-6 g-3 align-items-center mb-3">
+
+    <button id="submitBtn" type="submit" class="col-lg-3 text-uppercase btn btn-secondary">
+      Edit
+    </button>
+  </div>
+</form>
