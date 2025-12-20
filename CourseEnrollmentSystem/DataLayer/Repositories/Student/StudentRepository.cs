@@ -12,7 +12,7 @@ public class StudentRepository : GenericRepository<Student>,IStudentRepository
 
     public Student? Get(string email)
     {
-        var rating = applicationDbContext.Set<Student>().FirstOrDefault(s => s.Email == email);
-        return rating;
+        var student = applicationDbContext.Set<Student>().FirstOrDefault(s => s.Email == email);
+        return student;
     }
 }

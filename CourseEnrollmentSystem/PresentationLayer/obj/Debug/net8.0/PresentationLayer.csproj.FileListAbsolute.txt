@@ -21,6 +21,7 @@ E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\n
 E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\PresentationLayer.MvcApplicationPartsAssemblyInfo.cache
 E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\PresentationLayer.RazorAssemblyInfo.cache
 E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\PresentationLayer.RazorAssemblyInfo.cs
+E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\PresentationLayer.sourcelink.json
 E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\staticwebassets.build.json
 E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\staticwebassets.development.json
 E:\Course Enrollment System\CourseEnrollmentSystem\PresentationLayer\obj\Debug\net8.0\staticwebassets\msbuild.PresentationLayer.Microsoft.AspNetCore.StaticWebAssets.props

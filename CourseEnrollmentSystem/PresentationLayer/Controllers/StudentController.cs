@@ -29,6 +29,7 @@ public class StudentController : Controller
         #region Pagenation loading
         var students = studentService.GetAll(id!.Value, studentsPageSize);
           ViewBag.StudentsCount = studentService.GetCount();
+          ViewBag.StudentsPageNumber = id!.Value;
           ViewBag.StudentsPageSize =studentsPageSize;
         #endregion
 
@@ -169,7 +170,11 @@ public class StudentController : Controller
 
   public IActionResult Delete(int id)
   {
-    studentService.RemoveById(id);
+            var result = studentService.RemoveById(id);
+        if (result == false)
+        {
+            return NotFound();
+        }
     return RedirectToAction("Index");
   }
 

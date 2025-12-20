@@ -10,11 +10,11 @@ namespace PresentationLayer.Controllers;
 public class CourseController : Controller
 {
     public int coursesPageSize = 10;
-    private readonly ICourseService CourseService;
+    private readonly ICourseService courseService;
 
-    public CourseController(ICourseService CourseService)
+    public CourseController(ICourseService courseService)
     {
-        this.CourseService = CourseService;
+        this.courseService = courseService;
     }
 
     public IActionResult Index(int? id)
@@ -26,8 +26,9 @@ public class CourseController : Controller
             }
 
         #region Pagenation loading
-        var courses = CourseService.GetAll(id!.Value, coursesPageSize);
-          ViewBag.CoursesCount = CourseService.GetCount();
+        var courses = courseService.GetAll(id!.Value, coursesPageSize);
+          ViewBag.CoursesCount = courseService.GetCount();
+          ViewBag.CoursesPageNumber = id!.Value;
           ViewBag.CoursesPageSize = coursesPageSize;
         #endregion
 
@@ -49,7 +50,7 @@ public class CourseController : Controller
             {
                 return BadRequest();
             }
-            var course = CourseService.GetById(id!.Value);
+            var course = courseService.GetById(id!.Value);
             if (course == null)
             {
                 return NotFound();
@@ -75,7 +76,7 @@ public class CourseController : Controller
   {
     if (ModelState.IsValid)
     {
-        bool result = CourseService.Add(
+        bool result = courseService.Add(
                     new Course
                     {
                         Id = courseViewModel.Id,
@@ -91,9 +92,6 @@ public class CourseController : Controller
         }
       return RedirectToAction("Index", "Course");
 
-      /*   
-           return RedirectToAction(HttpContext.Session.GetInt32("CourseId").ToString(), "Course"
-     , new { Id = 1 });*/
     }
     return View();
   }
@@ -101,7 +99,7 @@ public class CourseController : Controller
       [HttpGet]
     public IActionResult Edit(int id)
     {
-        var Course = CourseService.GetById(id);
+        var Course = courseService.GetById(id);
         if (Course == null)
         {
             return NotFound();
@@ -130,7 +128,7 @@ public class CourseController : Controller
       {
         return BadRequest();
       }
-                  bool result  = CourseService.Update( new Course
+                  bool result  = courseService.Update( new Course
                     {
                         Id = courseViewModel.Id,
                         Title=courseViewModel.Title,
@@ -141,8 +139,6 @@ public class CourseController : Controller
       {
         return View(courseViewModel);
       }
-/*            return RedirectToAction(HttpContext.Session.GetInt32("CourseId").ToString(), "Course"
-               , new { Id = 1 });*/
 
                      return RedirectToAction("Index", "Course");
         }
@@ -150,19 +146,16 @@ public class CourseController : Controller
     }
 
 
-    public IActionResult Delete(int Id)
+    public IActionResult Delete(int id)
     {
-        var Course = CourseService.GetById(Id);
-        if (Course == null)
+         
+        var result = courseService.RemoveById(id);
+        if (result == false)
         {
             return NotFound();
         }
-         CourseService.RemoveById(Id);
 
-/*        return RedirectToAction(HttpContext.Session.GetInt32("CourseId").ToString(), "Courses"
-               , new { Id = 1 });*/
-
-                     return RedirectToAction("Index", "Course");
+        return RedirectToAction("Index", "Course");
     }
 
 }

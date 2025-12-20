@@ -3,10 +3,7 @@
 }
 
 @model CreateEnrollmentViewModel
-
-
-
-<form id="enrollmentForm" name="Form1" enctype="multipart/form-data" class="container"
+            <form id="enrollmentForm" class="container"
   method="post">
 
   <div class="col-12 text-center container p-3">
@@ -36,20 +33,32 @@
   </div>
 </form>
 
+<div id="enrollmentsTable">
+
+</div>
 
 <script type="text/javascript" src="~/lib/jquery/dist/jquery.min.js"></script>
 <script type="text/javascript">
 
 
 $(document).ready(function () {
-                
+
+ $.get('/enrollment/getAllEnrollments',function(result)
+{
+
+$("#enrollmentsTable").html(result);
+
+});      
+
+
     $("#enrollmentForm").submit(function (e) {
         e.preventDefault(); 
        $.post('/enrollment/create', $(this).serialize(), function (response) {
                         if (response.success) {
                                      alert(response.message);
                             $("#availableSlots").text("available "+response.currentSlots + " solts");
-               
+                             
+                            $("#enrollmentsTable").load('/enrollment/getAllEnrollments');  
                         }
                         else
                         {

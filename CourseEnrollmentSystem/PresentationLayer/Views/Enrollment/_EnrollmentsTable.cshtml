@@ -1,0 +1,31 @@
+@model List<EnrollmentViewModel>
+    <table class="text-center container table table-striped">
+        <thead>
+            <th>#</th>
+    <th>Student Fullname</th>
+    <th>Course Title</th>
+        <th></th>
+        </thead>
+        <tbody>
+
+            @{
+              
+                int count = 0;
+                foreach (var enrollment in Model)
+                {
+                    count++;
+                    <tr>
+                        <th scope="row">@count</th>
+                        <td>@enrollment.StudentFullName</td>
+                        <td>@enrollment.CourseTitle</td>
+
+                        <td> 
+                            <a class="btn btn-danger mb-1" href="/enrollment/delete/@enrollment.StudentId/@enrollment.CourseId"
+                                onclick="return confirm('Are you sure you want to delete this enrollment ?')">Delete</a>
+                        </td>
+                    </tr>
+
+                }
+            }
+        </tbody>
+    </table>

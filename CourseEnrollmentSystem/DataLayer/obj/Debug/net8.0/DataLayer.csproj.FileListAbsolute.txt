@@ -6,6 +6,7 @@ E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\Da
 E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.AssemblyInfoInputs.cache
 E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.AssemblyInfo.cs
 E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.csproj.CoreCompileInputs.cache
+E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.sourcelink.json
 E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.dll
 E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\refint\DataLayer.dll
 E:\Course Enrollment System\CourseEnrollmentSystem\DataLayer\obj\Debug\net8.0\DataLayer.pdb

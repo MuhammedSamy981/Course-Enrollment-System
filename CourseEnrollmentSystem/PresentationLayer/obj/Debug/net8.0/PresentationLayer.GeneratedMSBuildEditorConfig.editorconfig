@@ -34,8 +34,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXF9EZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Course Enrollment System/CourseEnrollmentSystem/PresentationLayer/Views/Enrollment/Create.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5yb2xsbWVudFxDcmVhdGUuY3NodG1s
+[E:/Course Enrollment System/CourseEnrollmentSystem/PresentationLayer/Views/Enrollment/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5yb2xsbWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Course Enrollment System/CourseEnrollmentSystem/PresentationLayer/Views/Enrollment/_EnrollmentsTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5yb2xsbWVudFxfRW5yb2xsbWVudHNUYWJsZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [E:/Course Enrollment System/CourseEnrollmentSystem/PresentationLayer/Views/Home/Index.cshtml]

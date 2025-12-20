@@ -1,5 +1,6 @@
 using DataLayer.Database;
 using DataLayer.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace DataLayer.Repositories;
 public class EnrollmentRepository : GenericRepository<Enrollment>,IEnrollmentRepository
@@ -8,6 +9,12 @@ public class EnrollmentRepository : GenericRepository<Enrollment>,IEnrollmentRep
     public EnrollmentRepository(ApplicationDbContext applicationDbContext) : base(applicationDbContext)
     {
       this.applicationDbContext = applicationDbContext;   
+    }
+
+        public new List<Enrollment> GetAll()
+    {
+        return applicationDbContext.Set<Enrollment>().Include(e => e.Student).Include(e => e.Course)
+        .AsNoTracking().ToList();
     }
 
       public int GetCountByCourseId(int id)

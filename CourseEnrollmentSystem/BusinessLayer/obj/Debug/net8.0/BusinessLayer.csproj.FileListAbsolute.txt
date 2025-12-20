@@ -8,6 +8,7 @@ E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.
 E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\BusinessLayer.AssemblyInfoInputs.cache
 E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\BusinessLayer.AssemblyInfo.cs
 E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\BusinessLayer.csproj.CoreCompileInputs.cache
+E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\BusinessLayer.sourcelink.json
 E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\BusinessLayer.csproj.CopyComplete
 E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\BusinessLayer.dll
 E:\Course Enrollment System\CourseEnrollmentSystem\BusinessLayer\obj\Debug\net8.0\refint\BusinessLayer.dll

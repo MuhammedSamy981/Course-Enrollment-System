@@ -18,7 +18,7 @@
         <tbody>
 
             @{
-                int count = 0;
+                int count = (ViewBag.studentsPageNumber-1)*ViewBag.studentsPageSize;
                 foreach (var student in Model)
                 {
                     count++;
